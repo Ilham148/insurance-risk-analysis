@@ -9,7 +9,7 @@ ENV/
 .env.*
 
 # ── Data files — do NOT commit CSVs to GitHub ──────────────────
-data/
+#data/
 *.csv
 *.xlsx
 *.xls
@@ -45,4 +45,4 @@ Thumbs.db
 
 # --- Data & Large Files ---
 # Tracked by DVC, must be ignored by Git
-/data/
+#/data/
